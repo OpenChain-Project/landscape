@@ -659,7 +659,7 @@ landscape:
             homepage_url: https://sourcecodecontrol.co/
           - name: SunSquare
             logo: sunsquare.svg
-            homepage_url: https://www.sunsquare.asia/
+            homepage_url: https://www.sunsquare.tech/
           - name: Synergon AB
             logo: synergon.svg
             homepage_url: https://synergon.se/
@@ -761,7 +761,7 @@ landscape:
             homepage_url: https://www.pwc.de/
           - name: SunSquare
             logo: sunsquare.svg
-            homepage_url: https://www.sunsquare.asia/
+            homepage_url: https://www.sunsquare.tech/
           - name: TIMETOACT
             logo: timetoact.svg
             homepage_url: https://www.timetoact.de/
